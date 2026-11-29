@@ -48,7 +48,7 @@ o.bind("SUPER + SHIFT + Z", "Log Out", "hyprctl dispatch exit")
 -- Hyprland do Omarchy -- por isso o script em vez de dispatch nativo)
 o.bind("SUPER + ALT + W", "Force Quit", "bash ~/.config/hypr/scripts/force-quit.sh")
 
-o.bind("SUPER + SHIFT + L", "Claude Code", { tui = "claude" })
+o.bind("SUPER + SHIFT + L", "Claude Code", "chatgpt")
 
 -- SUPER + CTRL + W era "Network" do padrão, mas abre o painel da barra
 -- padrão (oculta, bar-off) -- aqui abre o painel de rede do quickshell-dots.

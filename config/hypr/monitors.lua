@@ -5,5 +5,7 @@ hl.monitor({
   position = "auto",
   scale = 1,
   bitdepth = 10,
+  cm = "dcip3",
+  sdr_eotf = "gamma22",
   vrr = 0,
 })

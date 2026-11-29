@@ -5,7 +5,8 @@
       "centerBegin": [],
       "center": [],
       "centerEnd": [],
-      "right": []
+      "right": [],
+      "tray": []
     },
     "position": "top",
     "transparent": false
@@ -17,6 +18,9 @@
   "plugins": [
     {
       "id": "akshar.radio-atlas"
+    },
+    {
+      "id": "io.voxtype.settings"
     }
   ],
   "version": 1
