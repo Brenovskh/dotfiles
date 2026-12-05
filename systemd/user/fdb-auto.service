@@ -1,0 +1,6 @@
+[Unit]
+Description=Gerar cartas de exclusão de data brokers automaticamente
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python %h/f-ck_data_brokers/fuck_data_brokers.py auto

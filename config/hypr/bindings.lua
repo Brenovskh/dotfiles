@@ -29,7 +29,7 @@ o.bind("SUPER + SHIFT + Y", "CloudOTP", "/home/swanzax/Applications/CloudOTP/Clo
 -- SUPER + SHIFT + P era "Google Photos" (webapp) no padrão do Omarchy;
 -- substituído aqui pelo Ventic.
 hl.unbind("SUPER + SHIFT + P")
-o.bind("SUPER + SHIFT + P", "Ventic", "/home/swanzax/Applications/Ventic.AppImage")
+o.bind("SUPER + SHIFT + P", "Ventic", "env GDK_SCALE=1 /home/swanzax/Applications/Ventic.AppImage --force-device-scale-factor=1")
 
 -- SUPER + SHIFT + SPACE era "Toggle top bar" (omarchy-toggle-bar) no padrão
 -- do Omarchy; removido pois a barra padrão fica sempre desligada (bar-off) —
@@ -61,11 +61,17 @@ hl.unbind("F9")
 o.bind("F9", "Start dictation (push-to-talk)", "voxtype record start")
 o.bind("F9", "Stop dictation (push-to-talk)", "sh -c 'sleep 0.4; voxtype record stop'", { release = true })
 
+-- Desativar bindings padrão do Omarchy para ditado (ALT+SPACE e ALT+Alt_R)
+-- para evitar ativações acidentais — usamos apenas F9 (push-to-talk).
+hl.unbind("ALT + SPACE")
+hl.unbind("ALT + Alt_R")
+
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
-if o.dictation_installed and o.dictation_installed() then
-  o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
-end
+-- SUPER+CTRL+X desativado: usamos apenas F9 para ditado.
+-- if o.dictation_installed and o.dictation_installed() then
+--   o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+-- end
 
 -- OCR com melhorias para cirílico (ampliação 3x + correção de letras latim/cirílico).
 -- Substitui o padrão SUPER+CTRL+PRINT (era: omarchy-capture-text).

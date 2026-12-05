@@ -1,15 +1,22 @@
 {
   "bar": {
     "layout": {
-      "left": [],
-      "centerBegin": [],
       "center": [],
+      "centerBegin": [],
       "centerEnd": [],
-      "right": [],
+      "left": [],
+      "right": [
+        {
+          "id": "omarchy.mv7plus"
+        }
+      ],
       "tray": []
     },
     "position": "top",
     "transparent": false
+  },
+  "dock": {
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 2100,
